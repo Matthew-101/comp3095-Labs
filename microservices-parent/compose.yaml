@@ -1,0 +1,11 @@
+# docker compose -p comp3095-s2026 up -d
+# docker compose -p comp3095-s2026 up -d --build
+
+name: microservices
+
+include:
+  - product-service/compose.yaml
+  #- next-service/compose.yml
+
+volumes:
+  mongodb_data:

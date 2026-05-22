@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: product-service
+
+  # Update container name
+  mongodb:
+    uri: mongodb://admin:password@mongodb:27017/product-service?authSource=admin
+
+server:
+  port: 8080
+
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: '*'  #Expose all actuator endpoints via HTTP
+
+
